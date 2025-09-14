@@ -1,0 +1,14 @@
+{
+  "pca_components": 10,
+  "variance_threshold": 0.95,
+  "anomaly_threshold": 0.8,
+  "credential_stuffing_threshold": 0.7,
+  "min_events_for_profiling": 7,
+  "time_window_hours": 24,
+  "enable_geo_features": true,
+  "enable_temporal_features": true,
+  "block_list_path": "config/blocklist.json",
+  "block_list_refresh_interval": 3600,
+  "spark_app_name": "LoginAnomalyDetection",
+  "spark_master": "local[*]"
+}

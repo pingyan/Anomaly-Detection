@@ -1,0 +1,63 @@
+{
+  "description": "Sample block list configuration for login anomaly detection",
+  "created": "2025-01-01T00:00:00",
+  "version": "1.0",
+  "block_list_entries": [
+    {
+      "entry_type": "ip_address",
+      "value": "192.168.1.100",
+      "reason": "Known malicious IP address from threat intelligence",
+      "severity": "HIGH",
+      "created_date": "2025-01-01T00:00:00",
+      "is_active": true
+    },
+    {
+      "entry_type": "ip_address",
+      "value": "10.0.0.50",
+      "reason": "Repeated credential stuffing attempts",
+      "severity": "HIGH",
+      "created_date": "2025-01-01T00:00:00",
+      "is_active": true
+    },
+    {
+      "entry_type": "user_agent",
+      "value": "BadBot/1.0",
+      "reason": "Automated bot activity detected",
+      "severity": "MEDIUM",
+      "created_date": "2025-01-01T00:00:00",
+      "is_active": true
+    },
+    {
+      "entry_type": "user_agent",
+      "value": "python-requests/2.25.1",
+      "reason": "Suspicious automated requests",
+      "severity": "MEDIUM",
+      "created_date": "2025-01-01T00:00:00",
+      "is_active": true
+    },
+    {
+      "entry_type": "domain",
+      "value": "malicious-domain.com",
+      "reason": "Known phishing domain",
+      "severity": "HIGH",
+      "created_date": "2025-01-01T00:00:00",
+      "is_active": true
+    },
+    {
+      "entry_type": "user_id",
+      "value": "005000000000000AAA",
+      "reason": "Compromised account - temporary block",
+      "severity": "HIGH",
+      "created_date": "2025-01-01T00:00:00",
+      "is_active": true
+    },
+    {
+      "entry_type": "organization_id",
+      "value": "00D000000000000EAA",
+      "reason": "Organization under active attack",
+      "severity": "CRITICAL",
+      "created_date": "2025-01-01T00:00:00",
+      "is_active": true
+    }
+  ]
+}
